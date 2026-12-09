@@ -2,6 +2,16 @@
 
 All notable changes to `Qr` will be documented in this file
 
+## 3.1.2 - 2026-12-09
+
+### What's Changed
+
+* Bump stefanzweifel/changelog-updater-action from 1.12.0 to 1.13.0 by @dependabot[bot] in https://github.com/lara-zeus/qr/pull/85
+* Bump esbuild from 0.19.9 to 0.28.2 by @dependabot[bot] in https://github.com/lara-zeus/qr/pull/86
+* Bump stefanzweifel/changelog-updater-action from 1.13.0 to 1.13.3 by @dependabot[bot] in https://github.com/lara-zeus/qr/pull/87
+
+**Full Changelog**: https://github.com/lara-zeus/qr/compare/3.1.1...3.1.2
+
 ## 3.0.1 - 2026-06-12
 
 ### What's Changed
@@ -58,6 +68,7 @@ All notable changes to `Qr` will be documented in this file
    
     // to customize the upload directory
     ->uploadDirectory('qr-dir'),
+
 
 
 
